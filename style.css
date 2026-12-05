@@ -1,0 +1,11 @@
+.cabecalho{
+    background-color: rgb(68, 0, 68);
+    padding: 20px;
+    color: white;
+    text-align: center;
+    font-size: 50px;
+}
+.rodape{
+    background-color: rgb(68, 0, 68);
+    text-align: center;
+}
